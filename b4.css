@@ -1,0 +1,33 @@
+*{
+    margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{font-family:Arial, 'Times New Roman', Times, serif; 
+color: #56fce6;
+}
+header{background-color: #00006e;
+padding:1rem,2rem;
+}
+nav a{color:rgb(91, 255, 140);
+text-decoration:none;
+margin: right 1rem;
+}
+main{
+    max-width :1200px;
+    margin:0 auto;
+    padding:2rem;
+    display:grid;
+    grid-template-columns:2fr,1fr;
+    gap:2rem;
+}
+section,article{
+    padding:1.5rem;
+    background: #e4ff6a;
+    border: radius 8px;
+}
+footer{text-align: center;
+padding: 1rem;
+                        /nav>
+background #000color:rgb(97.06);
+}

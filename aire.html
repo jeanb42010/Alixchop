@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8"
+       <meta name="viewport" content="widht-devicewidht, initiale-scale1.0">
+     <title>calcule de l'aire d'un rectangle</title>
+     <link rel="stylesheet" href={{  url_for ('static',filename='style.css')}}">
+</head>
+<body>
+
+      <div class="container">
+        <h1>calcul de l'aire d'un rectangle</h1>
+
+        <label for="longueur">longueur :</label>
+        <input type="number" id="longueur" placeholder="Entrez la longueur">
+
+        <label for="largeur"> Largeur :</label>
+        <input type="number" id="largeur" placeholder="entrer la longeur"
+           calculer
+        <button onclick="calculJS()">calculer avec javascript
+       </button>
+       <button onclick="calculpython()">calculer avec python</button>
+
+    <h2 id="resultat"></h2>
+      </div>
+      <script src="{{ url_for('static'filename='script.js'}}"></script>
+</body>
+</html>
+     
+
